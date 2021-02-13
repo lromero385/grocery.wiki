@@ -6,3 +6,5 @@
 |2|A user should be able to checkout groceries with a cashier | High | None|
 |3|A user should be able to redeem coupons with a cashier | Low | |
 |4|A user should be able to make a complaint to a manager| Medium ||
+
+[Use-Case Diagram](https://raw.githubusercontent.com/lromero385/grocery/main/pics/use-case-1.png)![](https://raw.githubusercontent.com/lromero385/grocery/main/pics/use-case-1.png)
