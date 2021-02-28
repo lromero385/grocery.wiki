@@ -4,7 +4,7 @@ Scalability, Reliability, Availability, Regulatory, Capacity, Maintainability, S
 
 | ID | Requirement | Priority | Comment |
 |--- | ---         | ---      | ---     |
-|1| |  |  |
-|2| |  | |
-|3| |  | |
+|1|Speed | Medium | None |
+|2|Accuracy | High| None|
+|3| secure| High |None |
 |4|| ||
